@@ -1,16 +1,14 @@
 <div align="center">
 
 <!-- HEADER BANNER -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=180&section=header&text=RafaeL%20Malaquias&fontSize=52&fontColor=22d3ee&fontAlignY=38&desc=Junior%20Software%20Developer%20%&descSize=17&descAlignY=60&descColor=a78bfa&animation=twinkling" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24,30&height=180&section=header&text=RafaeL%20Malaquias&fontSize=52&fontColor=22d3ee&fontAlignY=38&desc=%&descSize=17&descAlignY=60&descColor=a78bfa&animation=twinkling" />
 
-<!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&pause=1200&color=22D3EE&center=true&vCenter=true&repeat=true&width=580&height=45&lines=Junior+Software+Developer;Front-end+Developer;Backend+Development+Learner;Linux+%26+Server+Enthusiast;Lua+%26+Game+Server+Developer;Building+and+deploying+personal+projects" alt="Typing SVG" />
 
 </div>
 
 ---
 
-<!-- TERMINAL BIO -->
+<!-- TERMINAL BIO 
 ```bash
 $ whoami
 ```
@@ -33,7 +31,7 @@ $ whoami
 }
 ```
 
----
+----->
 
 ## 👾 Technical Profile
 
@@ -80,68 +78,6 @@ Most of my systems work happens in personal VPS labs and study environments wher
 
 > ⚠️ Technologies marked as *Currently Learning* are active study areas — not proven production skills.
 
----
-
-## 🖥 Personal Labs & VPS Environments
-
-These are personal study and experimentation environments, not production infrastructure. They exist to practise hands-on skills outside of tutorials.
-
-```
-~/study-labs
-│
-├── linux-server-lab          # Debian/Ubuntu server configuration & administration
-├── windows-server-lab        # Windows Server environments & Active Directory basics
-├── docker-experiments        # Container builds, volumes, networking
-├── web-server-deployments    # Nginx / Apache · reverse proxies · domain config
-├── game-server-projects      # FiveM · MTA · Lua scripting · resource management
-└── vps-practice-environments # Cloud VPS · SSH · firewall rules · service deployment
-```
-
-**Practised in these environments:**
-Server configuration · Docker deployment · VPS administration · Web hosting · Game server hosting · Networking · Troubleshooting · System maintenance
-
----
-
-## 🚀 Featured Projects
-
-### 🌐 Front-end
-
-| Project | Description | Stack | Links |
-|---|---|---|---|
-| **FocusTimer V2.0** | Responsive Pomodoro timer with focus modes, timer controls and sound management. Modular JS architecture deployed via GitHub Pages. | `HTML` `CSS` `JavaScript` | [Repo](https://github.com/RafaeL-Malaquias/FocusTimer-V2.0) · [Live](https://rafael-malaquias.github.io/FocusTimer-V2.0/) |
-| **Pokodex — PokéAPI** | Interactive Pokédex consuming live data from the PokéAPI. Displays Pokémon info, types, images and stats dynamically via JavaScript. | `HTML` `CSS` `JavaScript` `REST API` | [Repo](https://github.com/RafaeL-Malaquias/Pokodex-PokeAPI) |
-| **Projeto Strata** | Responsive image gallery focused on HTML/CSS visual presentation and content organisation. | `HTML` `CSS` | [Repo](https://github.com/RafaeL-Malaquias/Projeto-Strata) |
-| **Quicklist** | Front-end project focused on responsive layout, typography and JavaScript interaction. | `HTML` `CSS` `JavaScript` | [Repo](https://github.com/RafaeL-Malaquias/Quicklist) |
-| **Projeto Discover** | Front-end project using HTML, CSS, JavaScript and JSON data. | `HTML` `CSS` `JS` `JSON` | [Repo](https://github.com/RafaeL-Malaquias/Projeto-Discover) |
-
----
-
-### 🖥 Server & Scripting
-
-| Project | Description | Stack | Links |
-|---|---|---|---|
-| **Docker MTA Server** | Study project combining Docker, Linux server configuration, Lua setup files and game server deployment. | `Docker` `Linux` `Lua` `Bash` | [Repo](https://github.com/RafaeL-Malaquias/Docker-MTA-Server) |
-| **FiveM Scripts** | Collection of Lua scripts and experiments for FiveM resources and game server development. | `Lua` `FiveM` `Game Server` | [Repo](https://github.com/RafaeL-Malaquias/FiveM-Scripts) |
-
----
-
-## 📊 GitHub Statistics
-
-> ℹ️ Third-party statistics services (github-readme-stats, streak-stats) are community-hosted and may occasionally be unavailable.
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=RafaeL-Malaquias&show_icons=true&theme=transparent&bg_color=0f172a&title_color=22d3ee&icon_color=a78bfa&text_color=cbd5e1&border_color=1e293b&hide_border=false&count_private=true&rank_icon=github" />
-&nbsp;
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaeL-Malaquias&layout=compact&theme=transparent&bg_color=0f172a&title_color=22d3ee&text_color=cbd5e1&border_color=1e293b&hide_border=false&langs_count=8" />
-
-</div>
-
-<div align="center">
-
-<img width="60%" src="https://streak-stats.demolab.com?user=RafaeL-Malaquias&theme=transparent&background=0f172a&ring=22d3ee&fire=f472b6&currStreakLabel=a78bfa&currStreakNum=cbd5e1&sideLabels=a78bfa&sideNums=cbd5e1&dates=475569&stroke=1e293b&border=1e293b" />
-
-</div>
 
 ---
 
@@ -161,19 +97,6 @@ Server configuration · Docker deployment · VPS administration · Web hosting �
 
 ---
 
-## 🎯 Career Interests
-
-I am actively looking for opportunities where I can continue developing across the full stack and infrastructure layer.
-
-```
-What I am working toward:
-  → Backend development roles (Node.js · Python · Go)
-  → Junior DevOps or system administration positions
-  → Teams that value learning and hands-on growth
-  → Open-source collaboration
-```
-
----
 
 
 
